@@ -1,0 +1,16 @@
+target/
+out/
+bin/
+*.class
+*.log
+*.jar
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.DS_Store
+.env
+db.properties
+db.test.properties
