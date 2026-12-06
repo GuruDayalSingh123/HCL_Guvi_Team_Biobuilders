@@ -35,12 +35,11 @@ This project was developed as part of the **HCL GUVI** program.
 
 | Detail | Information |
 |---|---|
-| **Program / Course** | HCL GUVI – *(add course name, e.g. Full Stack Development)* |
-| **Project Title** | Online Healthcare Management System |
-| **Submitted By** | *(Your Name / Team Members)* |
-| **Mentor / Trainer** | *(Mentor name)* |
-| **Batch** | *(Batch name / year)* |
-| **Duration** | *(Start date – End date)* |
+|Program | HCL GUVI – (CSE(Data Science) |
+|Project Title - Online Healthcare Management System |
+|Submitted By | (Guru Dayal Singh , Abhinay Yadav, Ashutosh Tiwari, Nakshatra Joshi) |
+|Batch | (Batch year - 2029) |
+
 
 ### Learning Outcomes
 - Designed a role-based system with separate Patient, Doctor and Admin dashboards
@@ -254,5 +253,4 @@ online-healthcare-management-system/
 Ashutosh Tiwari Abhinay Yadav Nakshatra Joshi
 
 
-**Your Name** – [your.email@example.com](mailto:your.email@example.com)
-Project Link: [https://github.com/your-username/online-healthcare-management-system](https://github.com/your-username/online-healthcare-management-system)
+
